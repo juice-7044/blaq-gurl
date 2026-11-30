@@ -81,6 +81,10 @@ export default function RootLayout({
           data-brand-color="#111111"
           data-accent-color="#F2C14E"
         />
+        <script
+          src="https://ask.getcaros.com/forms.js"
+          data-form-key="mjO1dK1HH3g47PRloWdgl9Cno2sGEf-GgYjXj2Neq2w"
+        />
       </body>
     </html>
   )
